@@ -1,1 +1,68 @@
-{"schema":1,"version":"1.0.2","build":26112501,"title":"重要更新","content":"本次为重要升级，建议所有用户更新。\n\n· 阅读全面升级：全新小说阅读器、漫画阅读器上线，进度云同步，支持导入本地书籍\n· 新增公告中心，版本动态不错过\n· 播放更稳定：修复播放息屏、退出播放崩溃与声音残留；切到音乐自动停掉影视和直播\n· 阅读、公告、工具页打开动画焕新，底部栏新增音乐入口\n· 优化 VIP 源切换与整体播放体验","published_at":"2026-11-25T10:28:29+09:00","downloads":{"android":{"url":"https://www.senluopan.com/f/XMLQCQ/danbo_android.apk?v=26112501","file":"danbo_android_11-25.apk","size":200482606,"sha256":"822fc82b3c5799a294861935cc04102c2258daa8cdcfb35e69c6eb1734a0f06c"},"mac_arm64":{"url":"https://www.senluopan.com/f/vopPSP/danbo_mac_apple.dmg?v=26112501","file":"danbo_mac_arm64_11-25.dmg","size":58747525,"sha256":"054fa0a57f65bb048011078149018309fad641f9d30b9f4707ab914a0e7c3cc7"},"mac_intel_x64":{"url":"https://www.senluopan.com/f/P06LIK/danbo_mac_intel.dmg?v=26112501","file":"danbo_mac_intel_x64_11-25.dmg","size":61218041,"sha256":"8044f40dd6c797b394af60c2bbcf6a37d2cdae345402b0da5c5fca0a367db710"},"windows":{"url":"https://www.senluopan.com/f/M4gZIq/danbo_windows_x64.exe?v=26112501","file":"danbo_windows_x64_11-25.exe","size":44985316,"sha256":"cd3cd4ce869bd35c379780f68a211c3b30ea5fcbd6c86ec1bc86124aff8759df"},"ios_ipa":{"url":"https://www.senluopan.com/f/Qno0hG/danbo_ios.ipa.zip?v=26112501","file":"danbo_ios_11-25.ipa.zip","size":39796099,"sha256":"029f75961081f4152e37ee69159c4e603b81e8b67495383c8c07077a1ac30165"},"linux":{"url":"https://www.senluopan.com/f/pbVnQi1/danbo_linux.tar.gz?v=26110401","file":"danbo_linux_x64_11-04.tar.gz","size":77886587,"sha256":"01a0df9873c749f04ffd35896d1f659c6d35b77851240b51e89b5ae139eccee4"}},"testflight":[{"bundle_id":"com.danbo.dbxq","url":"https://testflight.apple.com/join/aX6mrETv","review":"APPROVED"},{"bundle_id":"com.danbo.dbxq1","url":"https://testflight.apple.com/join/rwEncmX3","review":"APPROVED"},{"bundle_id":"com.danbo.dbxq2","url":"https://testflight.apple.com/join/U1uy34cq","review":"APPROVED"},{"bundle_id":"com.danbo.dbxq3","url":"https://testflight.apple.com/join/bDb7WBtD","review":"APPROVED"}]}
+{
+ "schema": 1,
+ "version": "1.0.2",
+ "build": 26112501,
+ "title": "重要更新",
+ "content": "本次为重要升级，建议所有用户更新。\n\n· 阅读全面升级：全新小说阅读器、漫画阅读器上线，进度云同步，支持导入本地书籍\n· 新增公告中心，版本动态不错过\n· 播放更稳定：修复播放息屏、退出播放崩溃与声音残留；切到音乐自动停掉影视和直播\n· 阅读、公告、工具页打开动画焕新，底部栏新增音乐入口\n· 优化 VIP 源切换与整体播放体验",
+ "published_at": "2026-11-25T10:28:29+09:00",
+ "downloads": {
+  "android": {
+   "url": "https://www.senluopan.com/f/XMLQCQ/danbo_android.apk?v=26112501",
+   "file": "danbo_android_11-25.apk",
+   "size": 200482606,
+   "sha256": "822fc82b3c5799a294861935cc04102c2258daa8cdcfb35e69c6eb1734a0f06c"
+  },
+  "mac_arm64": {
+   "url": "https://www.senluopan.com/f/vopPSP/danbo_mac_apple.dmg?v=26112501",
+   "file": "danbo_mac_arm64_11-25.dmg",
+   "size": 58747525,
+   "sha256": "054fa0a57f65bb048011078149018309fad641f9d30b9f4707ab914a0e7c3cc7"
+  },
+  "mac_intel_x64": {
+   "url": "https://www.senluopan.com/f/P06LIK/danbo_mac_intel.dmg?v=26112501",
+   "file": "danbo_mac_intel_x64_11-25.dmg",
+   "size": 61218041,
+   "sha256": "8044f40dd6c797b394af60c2bbcf6a37d2cdae345402b0da5c5fca0a367db710"
+  },
+  "windows": {
+   "url": "https://www.senluopan.com/f/M4gZIq/danbo_windows_x64.exe?v=26112501",
+   "file": "danbo_windows_x64_11-25.exe",
+   "size": 44985316,
+   "sha256": "cd3cd4ce869bd35c379780f68a211c3b30ea5fcbd6c86ec1bc86124aff8759df"
+  },
+  "ios_ipa": {
+   "url": "https://www.senluopan.com/f/Qno0hG/danbo_ios.ipa.zip?v=26112501",
+   "file": "danbo_ios_11-25.ipa.zip",
+   "size": 39796099,
+   "sha256": "029f75961081f4152e37ee69159c4e603b81e8b67495383c8c07077a1ac30165"
+  },
+  "linux": {
+   "url": "https://www.senluopan.com/f/pbVnQi1/danbo_linux.tar.gz?v=26110401",
+   "file": "danbo_linux_x64_11-04.tar.gz",
+   "size": 77886587,
+   "sha256": "01a0df9873c749f04ffd35896d1f659c6d35b77851240b51e89b5ae139eccee4"
+  }
+ },
+ "testflight": [
+  {
+   "bundle_id": "com.danbo.dbxq",
+   "url": "https://testflight.apple.com/join/aX6mrETv",
+   "review": "APPROVED"
+  },
+  {
+   "bundle_id": "com.danbo.dbxq1",
+   "url": "https://testflight.apple.com/join/rwEncmX3",
+   "review": "APPROVED"
+  },
+  {
+   "bundle_id": "com.danbo.dbxq2",
+   "url": "https://testflight.apple.com/join/U1uy34cq",
+   "review": "APPROVED"
+  },
+  {
+   "bundle_id": "com.danbo.dbxq3",
+   "url": "https://testflight.apple.com/join/bDb7WBtD",
+   "review": "APPROVED"
+  }
+ ]
+}
