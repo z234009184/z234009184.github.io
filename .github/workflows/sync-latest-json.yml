@@ -1,0 +1,80 @@
+name: sync-latest-json
+
+# 备用官网（GitHub Pages）单一真源同步：
+# 定时从主站 https://danboxingqiu.cn/latest.json 拉取；仅当内容变化才提交，
+# 且只允许改动 latest.json 一个文件；主站拉取失败则保留最后一份好副本；
+# 若主站某平台字段缺失，保留备用站旧值不删除，并开 issue 告警。
+on:
+  schedule:
+    - cron: '17 * * * *' # 每小时第 17 分钟
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: sync-latest-json
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 拉取并合并 latest.json（缺失平台保留旧值）
+        id: merge
+        run: |
+          set -euo pipefail
+          url="https://danboxingqiu.cn/latest.json?t=$(date +%s)"
+          if ! code=$(curl -fsS -o /tmp/latest.new.json -w '%{http_code}' --max-time 30 -H 'Cache-Control: no-cache' "$url"); then
+            echo "拉取失败，保留最后好副本"; echo "state=fetch_failed" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          [ "$code" = "200" ] || { echo "HTTP $code，保留最后好副本"; echo "state=http_$code" >> "$GITHUB_OUTPUT"; exit 0; }
+          python3 - <<'PY'
+          import json, pathlib
+          new = json.load(open('/tmp/latest.new.json'))
+          assert isinstance(new, dict) and new.get('schema') == 1 and isinstance(new.get('downloads'), dict)
+          p = pathlib.Path('latest.json')
+          missing = []
+          if p.exists():
+              old = json.load(open(p))
+              for k, v in (old.get('downloads') or {}).items():
+                  if k not in new['downloads']:
+                      new['downloads'][k] = v
+                      missing.append(k)
+          pathlib.Path('/tmp/latest.merged.json').write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n")
+          pathlib.Path('/tmp/missing.txt').write_text(','.join(missing))
+          PY
+          cp /tmp/latest.merged.json latest.json
+          echo "state=ok" >> "$GITHUB_OUTPUT"
+          if [ -s /tmp/missing.txt ]; then echo "missing=$(cat /tmp/missing.txt)" >> "$GITHUB_OUTPUT"; fi
+
+      - name: 仅允许 latest.json 变更
+        if: steps.merge.outputs.state == 'ok'
+        run: |
+          changed=$(git status --porcelain | awk '{print $2}')
+          [ -z "$changed" ] && exit 0
+          [ "$changed" = "latest.json" ] || { echo "意外改动：$changed"; git checkout -- .; exit 1; }
+
+      - name: 有变化才提交
+        if: steps.merge.outputs.state == 'ok'
+        run: |
+          git add latest.json
+          if git diff --cached --quiet; then echo "无变化"; exit 0; fi
+          git config user.name 'danbo-site-bot'
+          git config user.email 'danbo-site-bot@users.noreply.github.com'
+          git commit -m "chore(latest.json): sync from danboxingqiu.cn"
+          git push
+
+      - name: 缺失平台告警
+        if: steps.merge.outputs.missing != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create \
+            --title "latest.json 缺少平台：${{ steps.merge.outputs.missing }}" \
+            --body "备用站已保留旧值、未删除；请检查主站 latest.json 的 downloads 字段。" || true

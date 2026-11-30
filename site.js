@@ -42,16 +42,9 @@ function applyRelease(release) {
         .filter(Boolean);
       if (approved.length) url = approved[Math.floor(Math.random() * approved.length)];
     } else {
-      // 森络盘固定直链：覆盖上传后地址不变，只附带构建号避开缓存，不再用 latest.json 的链接覆盖
-      const fixed = safeUrl(link.getAttribute("href") || "", /(^|\.)senluopan\.com$/i);
-      if (fixed) {
-        const fixedUrl = new URL(fixed);
-        if (release.build) fixedUrl.searchParams.set("v", String(release.build));
-        url = fixedUrl.href;
-      } else {
-        const item = release.downloads[key];
-        url = item && safeUrl(item.url, /(^|\.)(lanzou[a-z]*|senluopan)\.com$/i);
-      }
+      // 单一真源：一律取 latest.json 的 downloads.url（已含 ?v=build），不再使用写死 href
+      const item = release.downloads[key];
+      url = item && safeUrl(item.url, /(^|\.)(lanzou[a-z]*|senluopan)\.com$/i);
     }
     if (!url) return;
     link.href = url;
@@ -108,7 +101,18 @@ document.addEventListener('DOMContentLoaded', () => {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const mobile = window.matchMedia('(max-width: 767px)');
   root.classList.add('enhanced');
-  loadRelease().then(applyRelease).catch(() => { /* 保留页面内置下载链接 */ });
+  loadRelease().then(applyRelease).catch(() => {
+    const err = document.querySelector('[data-download-error]');
+    if (err) {
+      err.hidden = false;
+      err.textContent = '获取下载信息失败，请稍后重试，或直接访问 ';
+      const link = document.createElement('a');
+      link.href = 'https://danboxingqiu.cn/latest.json';
+      link.textContent = 'latest.json';
+      err.appendChild(link);
+      err.appendChild(document.createTextNode('。'));
+    }
+  });
 
   // Apply the saved theme before paint; keep all controls in sync here.
   const themeButton = document.querySelector('.theme-toggle');
