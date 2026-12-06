@@ -1,46 +1,46 @@
 {
  "schema": 1,
  "version": "1.0.2",
- "build": 26120301,
+ "build": 26120601,
  "title": "蛋蛋不语更新",
- "content": "短剧连续播放更稳，追剧不再中途中断\n播放异常可自动恢复，不用重进 App\n短剧搜索、推荐与目录换用更稳定的数据源，找不到时自动换源\nLinux 版下载链接已修复",
- "published_at": "2026-12-03T18:59:15+08:00",
+ "content": "首页「豆瓣高分」入口更名为「高分精选」\n移除首页豆瓣年度榜单外链卡片",
+ "published_at": "2026-12-06T17:08:54+08:00",
  "downloads": {
   "android": {
-   "url": "https://www.senluopan.com/f/WmoaEtO/danbo_android.apk?v=26120301",
-   "file": "danbo_android_12-03.apk",
-   "size": 203292976,
-   "sha256": "ec840e2191cc911f35449492d84c4a2960ffb7d0a42ad45b4e435f45586fdf57"
+   "url": "https://www.senluopan.com/f/WmoaEtO/danbo_android.apk?v=26120601",
+   "file": "danbo_android_12-06.apk",
+   "size": 203198376,
+   "sha256": "af69cfe44f9fc4cb32b2081bb8d711a13a68236793aafbf8f636d5218f574567"
   },
   "mac_arm64": {
-   "url": "https://www.senluopan.com/f/kazKASd/danbo_mac_apple.dmg?v=26120301",
-   "file": "danbo_mac_arm64_12-03.dmg",
-   "size": 59945417,
-   "sha256": "270cf32dd3b71788b202e904087079003c886c1d3a11a18b6f9797e8f54b40be"
+   "url": "https://www.senluopan.com/f/kazKASd/danbo_mac_apple.dmg?v=26120601",
+   "file": "danbo_mac_arm64_12-06.dmg",
+   "size": 58993390,
+   "sha256": "f6e65277363a0aeb5b75331a3ae43c2f5aab9abbad5a23efb97806986b1c90f2"
   },
   "mac_intel_x64": {
-   "url": "https://www.senluopan.com/f/MOb1oHq/danbo_mac_intel.dmg?v=26120301",
-   "file": "danbo_mac_intel_x64_12-03.dmg",
-   "size": 60748737,
-   "sha256": "7b34340ca1dc7ff4975872575da370a5f76cf94d4f80dbff617669f0f281dcf0"
+   "url": "https://www.senluopan.com/f/MOb1oHq/danbo_mac_intel.dmg?v=26120601",
+   "file": "danbo_mac_intel_x64_12-06.dmg",
+   "size": 61169987,
+   "sha256": "2b0b84ba4c3577e3bb536f46cd7f063841d3519b4a3dca42a0fb61f8e222b729"
   },
   "windows": {
-   "url": "https://www.senluopan.com/f/N79a0Fa/danbo_windows_x64.exe?v=26120301",
-   "file": "danbo_windows_x64_12-03.exe",
-   "size": 45130773,
-   "sha256": "b18c124921daae2bbeadde1b92d0807ef742f8cb969235534744100f584f5057"
+   "url": "https://www.senluopan.com/f/N79a0Fa/danbo_windows_x64.exe?v=26120601",
+   "file": "danbo_windows_x64_12-06.exe",
+   "size": 43391214,
+   "sha256": "a3309c0b17ff75430695863458096115c53a115dae6f35e51640addfda18bdef"
   },
   "ios_ipa": {
-   "url": "https://www.senluopan.com/f/z8bXQc1/danbo_ios.ipa.zip?v=26120301",
-   "file": "danbo_ios_12-03.ipa.zip",
-   "size": 40188704,
-   "sha256": "3ebcd92e32721884960f552b2036f819afb8af29a45b67d146c693a49ea131bb"
+   "url": "https://www.senluopan.com/f/z8bXQc1/danbo_ios.ipa.zip?v=26120601",
+   "file": "danbo_ios_12-06.ipa.zip",
+   "size": 40363700,
+   "sha256": "d06f473eb579057e2ee818118fdbada53b89d955e7156d19975fff44b72e50ed"
   },
   "linux": {
-   "url": "https://www.senluopan.com/f/OkbadT4/danbo_linux.tar.gz?v=26120301",
-   "file": "danbo_linux_x64_12-03.tar.gz",
-   "size": 81519150,
-   "sha256": "20329cd4d334070fcef70248cdb9a9eedfb3bdddfcdf2b62cabe282138edf90c"
+   "url": "https://www.senluopan.com/f/OkbadT4/danbo_linux.tar.gz?v=26120601",
+   "file": "danbo_linux_x64_12-06.tar.gz",
+   "size": 79260976,
+   "sha256": "b1c889fb2ddd330765419d5ca887a9ee218a5baffd73b40f63f9d497b647cd03"
   }
  },
  "testflight": [
