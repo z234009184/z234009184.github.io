@@ -43,5 +43,11 @@
    "sha256": "b814d78f8bb5b025c7c3bce3b8350015803b0993ad8bd7b9c12e25447a92a463"
   }
  },
- "testflight": []
+ "testflight": [
+  {
+   "bundle_id": "com.danbo.dbxq",
+   "url": "https://testflight.apple.com/join/aX6mrETv",
+   "review": "APPROVED"
+  }
+ ]
 }
