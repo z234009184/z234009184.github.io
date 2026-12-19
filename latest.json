@@ -1,40 +1,40 @@
 {
  "schema": 1,
  "version": "1.0.2",
- "build": 26120801,
- "title": "蛋蛋不语更新",
- "content": "清晰度只显示设备能播放的，不再出现选了放不了的清晰度\n短剧遇到服务繁忙时会自动重试一次，减少点了没反应",
- "published_at": "2026-12-08T18:59:21+08:00",
+ "build": 26121801,
+ "title": "发现新版本",
+ "content": "本次为重要升级，建议所有用户更新。\n· 阅读大升级：新增番茄小说、喜马拉雅听书，阅读界面全新改版\n· 新增短视频频道，抖音内容刷起来\n· 短剧新增榜单与分类浏览，找剧更快\n· 音乐播放体验优化：预取、歌词聚焦、缓存更稳\n· 修复若干已知问题，提升整体稳定性",
+ "published_at": "2026-12-19T10:30:14+08:00",
  "downloads": {
   "android": {
-   "url": "https://www.senluopan.com/f/WmoaEtO/danbo_android.apk?v=26120801",
-   "file": "danbo_android_12-08.apk",
-   "size": 206895962,
-   "sha256": "a01910372da2e499c42b487aab76372469149e1eabc88c599909b90cb830f0c4"
+   "url": "https://www.senluopan.com/f/WmoaEtO/danbo_android.apk?v=26121801",
+   "file": "danbo_android_12-18.apk",
+   "size": 210621627,
+   "sha256": "b486c3b2fbf1ce648b1322242537fdcedd7c90285a185839b69936f146deaad9"
   },
   "mac_arm64": {
-   "url": "https://www.senluopan.com/f/kazKASd/danbo_mac_apple.dmg?v=26120801",
-   "file": "danbo_mac_arm64_12-08.dmg",
-   "size": 60149217,
-   "sha256": "44310d4b71fea5dec6eae55bc393e67392c3763c667222460ab0a753f267b384"
+   "url": "https://www.senluopan.com/f/kazKASd/danbo_mac_apple.dmg?v=26121801",
+   "file": "danbo_mac_arm64_12-18.dmg",
+   "size": 58740987,
+   "sha256": "b8433f331b2a31bc7d6d89a71a8d9008684da774d5e5f081e063175170a2c737"
   },
   "mac_intel_x64": {
-   "url": "https://www.senluopan.com/f/MOb1oHq/danbo_mac_intel.dmg?v=26120801",
-   "file": "danbo_mac_intel_x64_12-08.dmg",
-   "size": 62328154,
-   "sha256": "4dba45690c247b8ae2b185f41b88c85385d7728a5941810f28b8474792631e1b"
+   "url": "https://www.senluopan.com/f/MOb1oHq/danbo_mac_intel.dmg?v=26121801",
+   "file": "danbo_mac_intel_x64_12-18.dmg",
+   "size": 60879931,
+   "sha256": "eace0f0c09a5ef4bd86f636e63d0f547981e498d536e0131b248371e64d1e57d"
   },
   "windows": {
-   "url": "https://www.senluopan.com/f/N79a0Fa/danbo_windows_x64.exe?v=26120801",
-   "file": "danbo_windows_x64_12-08.exe",
-   "size": 43720624,
-   "sha256": "1f70373110540b2538c7257c10836b9951ea69dc91eddb3aeee6acbea1689f59"
+   "url": "https://www.senluopan.com/f/N79a0Fa/danbo_windows_x64.exe?v=26121801",
+   "file": "danbo_windows_x64_12-18.exe",
+   "size": 43934136,
+   "sha256": "4f2fde4426f198456059f0266b9374c188b38edded5fd3dcdd4126fb04e643bc"
   },
   "ios_ipa": {
-   "url": "https://www.senluopan.com/f/z8bXQc1/danbo_ios.ipa.zip?v=26120801",
-   "file": "danbo_ios_12-08.ipa.zip",
-   "size": 40624548,
-   "sha256": "386075a1aee0b5fa340984c02499db4cb7942053d7de131f07e462d7a023402c"
+   "url": "https://www.senluopan.com/f/z8bXQc1/danbo_ios.ipa.zip?v=26121801",
+   "file": "danbo_ios_12-18.ipa.zip",
+   "size": 39659029,
+   "sha256": "d49b9e4c22d34cd1cf0d8e94163bfa7ea83c32404a5063782b25d4eb88e7ff53"
   },
   "linux": {
    "url": "https://www.senluopan.com/f/OkbadT4/danbo_linux.tar.gz?v=26120801",
@@ -45,8 +45,23 @@
  },
  "testflight": [
   {
+   "bundle_id": "com.danbo.dbxq",
+   "url": null,
+   "review": "APPROVED"
+  },
+  {
    "bundle_id": "com.danbo.dbxq1",
-   "url": "https://testflight.apple.com/join/rwEncmX3",
+   "url": null,
+   "review": "APPROVED"
+  },
+  {
+   "bundle_id": "com.danbo.dbxq2",
+   "url": null,
+   "review": "APPROVED"
+  },
+  {
+   "bundle_id": "com.danbo.dbxq3",
+   "url": null,
    "review": "APPROVED"
   }
  ]
