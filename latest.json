@@ -45,23 +45,8 @@
  },
  "testflight": [
   {
-   "bundle_id": "com.danbo.dbxq",
-   "url": null,
-   "review": "APPROVED"
-  },
-  {
    "bundle_id": "com.danbo.dbxq1",
-   "url": null,
-   "review": "APPROVED"
-  },
-  {
-   "bundle_id": "com.danbo.dbxq2",
-   "url": null,
-   "review": "APPROVED"
-  },
-  {
-   "bundle_id": "com.danbo.dbxq3",
-   "url": null,
+   "url": "https://testflight.apple.com/join/rwEncmX3",
    "review": "APPROVED"
   }
  ]
