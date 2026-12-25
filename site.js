@@ -44,7 +44,7 @@ function applyRelease(release) {
     } else {
       // 单一真源：一律取 latest.json 的 downloads.url（已含 ?v=build），不再使用写死 href
       const item = release.downloads[key];
-      url = item && safeUrl(item.url, /(^|\.)(lanzou[a-z]*|senluopan)\.com$/i);
+      url = item && safeUrl(item.url, /(^|\.)((lanzou[a-z]*|senluopan)\.com|danboxingqiu\.cn)$/i);
     }
     if (!url) return;
     link.href = url;
