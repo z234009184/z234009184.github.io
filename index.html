@@ -15,7 +15,7 @@
   document.querySelector('meta[name="theme-color"]').content = document.documentElement.dataset.theme === 'light' ? '#f7f6fa' : '#0b0b10';
   </script>
   <link href="styles.css" rel="stylesheet"/>
-  <script defer="" src="site.js?v=2026122501">
+  <script defer="" src="site.js?v=2026123001">
   </script>
   <noscript>
    <style>
@@ -209,520 +209,110 @@
   </header>
   <main id="main">
    <section aria-labelledby="hero-title" class="hero" id="hero">
-    <div aria-hidden="true" class="hero-orbit">
-    </div>
     <div class="container hero-layout">
      <div class="hero-copy">
-      <p class="eyebrow">
-       <span class="status-dot">
-       </span>
-       你的私人娱乐星球
-       <span class="eyebrow-line">
-       </span>
-      </p>
-      <h1 id="hero-title">
-       好故事，
-       <br/>
-       <span>
-        随处上映。
-       </span>
-      </h1>
-      <p class="hero-description">
-       把影视、直播、音乐与阅读，
-       <br/>
-       装进日常的每一块屏幕。
-      </p>
+      <p class="eyebrow">DANBO <span></span> 你的私人娱乐星球</p>
+      <h1 id="hero-title">好故事，<br/><span>随处上映。</span></h1>
+      <p class="hero-description">把影视、直播、音乐与阅读，装进每一块屏幕。</p>
       <div class="hero-actions">
-       <a class="button button-primary" href="#download">
-        开启你的世界
+       <a class="primary" href="#download"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>立即下载</a>
+       <a href="#overview"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>探索产品</a>
+      </div>
+      <div class="platform-list">
+       <span>
         <svg aria-hidden="true" class="icon">
-         <use href="#i-arrow">
+         <use href="#i-phone">
          </use>
         </svg>
-       </a>
-       <a class="button button-text" href="#overview">
-        先逛逛
-        <svg aria-hidden="true" class="icon arrow-down">
-         <use href="#i-arrow">
+        iOS
+       </span>
+       <span>
+        <svg aria-hidden="true" class="icon">
+         <use href="#i-android">
          </use>
         </svg>
-       </a>
-      </div>
-      <p class="hero-footnote">
-       手机 · 电视 · 桌面
+        Android
+       </span>
        <span>
-        一个应用，自在切换。
+        <svg aria-hidden="true" class="icon">
+         <use href="#i-tv">
+         </use>
+        </svg>
+        Android TV
        </span>
-      </p>
-     </div>
-     <div class="hero-stage">
-      <span class="stage-eyebrow">
-       A SMALL PLANET. A BIG WORLD.
-      </span>
-      <div aria-hidden="true" class="stage-orbit">
-      </div>
-      <div class="app-window hero-desktop">
-       <div aria-hidden="true" class="window-bar">
-        <span class="window-dots">
-         <i>
-         </i>
-         <i>
-         </i>
-         <i>
-         </i>
-        </span>
-        <span>
-         danbo
-        </span>
-        <span class="window-indicator">
-        </span>
-       </div>
-       <picture>
-        <source height="1596" media="(max-width: 767px)" sizes="(max-width: 767px) 240px, 300px" srcset="assets/home-mobile-480.webp 480w, assets/home-mobile-800.webp 800w" width="800"/>
-        <img alt="蛋蛋不语影视首页，热门剧集与年度榜单" decoding="async" fetchpriority="high" height="879" loading="eager" sizes="(max-width: 767px) 240px, (max-width: 1100px) 60vw, 820px" src="assets/home-desktop-800.webp" srcset="assets/home-desktop-800.webp 800w, assets/home-desktop-1440.webp 1440w" width="1440"/>
-       </picture>
-      </div>
-      <div class="hero-phone phone-frame">
-       <picture>
-        <img alt="蛋蛋不语手机首页" decoding="async" fetchpriority="high" height="1596" loading="eager" sizes="220px" src="assets/home-mobile-480.webp" srcset="assets/home-mobile-480.webp 480w, assets/home-mobile-800.webp 800w" width="800"/>
-       </picture>
-      </div>
-      <span class="stage-caption">
-       <span class="tiny-dot">
-       </span>
-       真实界面，每一屏都熟悉
        <span>
-        01 — 03
+        <svg aria-hidden="true" class="icon">
+         <use href="#i-laptop">
+         </use>
+        </svg>
+        macOS
        </span>
-      </span>
-      <span aria-hidden="true" class="floating-tag">
-       <svg aria-hidden="true" class="icon">
-        <use href="#i-play">
-        </use>
-       </svg>
-       为热爱留一席
-      </span>
+       <span>
+        <svg aria-hidden="true" class="icon">
+         <use href="#i-windows">
+         </use>
+        </svg>
+        Windows
+       </span>
+      </div>
      </div>
-    </div>
-    <div class="container hero-bottom">
-     <span>
-      让喜欢，不止于发现。
-     </span>
-     <a href="#overview">
-      向下探索
-      <span aria-hidden="true" class="scroll-track">
-      </span>
-     </a>
-     <span class="hero-coordinate">
-      DANBO / EVERY SCREEN
-     </span>
+     <div class="stage" role="group" aria-label="应用界面轮播">
+      <div class="wall" aria-hidden="true">
+       <div><i class="poster d"></i><i class="poster h"></i><i class="poster a"></i><i class="poster e"></i></div>
+       <div><i class="poster g"></i><i class="poster f"></i><i class="poster b"></i><i class="poster c"></i></div>
+       <div><i class="poster i"></i><i class="poster a"></i><i class="poster h"></i><i class="poster d"></i></div>
+       <div><i class="poster c"></i><i class="poster e"></i><i class="poster g"></i><i class="poster f"></i></div>
+       <div><i class="poster b"></i><i class="poster e"></i><i class="poster c"></i><i class="poster d"></i></div>
+       <div><i class="poster f"></i><i class="poster d"></i><i class="poster g"></i><i class="poster b"></i></div>
+       <div><i class="poster a"></i><i class="poster d"></i><i class="poster b"></i><i class="poster f"></i></div>
+      </div>
+      <div class="phone">
+       <img src="assets/home-mobile-800.webp" alt="影视发现" fetchpriority="high"/>
+       <img src="assets/live-mobile-800.webp" alt="电视直播" hidden/>
+       <img src="assets/library-mobile-800.webp" alt="我的片库" hidden/>
+      </div>
+      <div class="pager">
+       <button aria-label="影视发现" aria-pressed="true"></button>
+       <button aria-label="电视直播" aria-pressed="false"></button>
+       <button aria-label="我的片库" aria-pressed="false"></button>
+      </div>
+     </div>
     </div>
    </section>
-   <div class="platform-strip">
-    <div class="container platform-inner">
-     <p>
-      从掌心，到客厅。
-     </p>
-     <div class="platform-list">
-      <span>
-       <svg aria-hidden="true" class="icon">
-        <use href="#i-phone">
-        </use>
-       </svg>
-       iOS
-      </span>
-      <span>
-       <svg aria-hidden="true" class="icon">
-        <use href="#i-android">
-        </use>
-       </svg>
-       Android
-      </span>
-      <span>
-       <svg aria-hidden="true" class="icon">
-        <use href="#i-tv">
-        </use>
-       </svg>
-       Android TV
-      </span>
-      <span>
-       <svg aria-hidden="true" class="icon">
-        <use href="#i-laptop">
-        </use>
-       </svg>
-       macOS
-      </span>
-      <span>
-       <svg aria-hidden="true" class="icon">
-        <use href="#i-windows">
-        </use>
-       </svg>
-       Windows
-      </span>
-     </div>
+   <section aria-labelledby="explore-title" class="container explore" id="overview">
+    <h2 id="explore-title">探索产品</h2>
+    <div class="scenes">
+      <article class="scene home reveal">
+       <h3><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>影视发现</h3>
+       <p>热门剧集、年度榜单与搜索</p>
+       <picture>
+        <source media="(max-width: 767px)" srcset="assets/home-mobile-480.webp"/>
+        <img src="assets/home-desktop-800.webp" alt="影视发现界面" loading="lazy"/>
+       </picture>
+       <button aria-label="放大影视发现界面" data-preview="assets/home-desktop-1440.webp" data-mobile-preview="assets/home-mobile-800.webp" data-preview-title="影视发现界面" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></button>
+      </article>
+      <article class="scene live reveal">
+       <h3><svg class="icon" aria-hidden="true"><use href="#i-tv"/></svg>电视直播</h3>
+       <p>频道分组、换源与全屏观看</p>
+       <picture>
+        <source media="(max-width: 767px)" srcset="assets/live-mobile-480.webp"/>
+        <img src="assets/live-desktop-800.webp" alt="电视直播界面" loading="lazy"/>
+       </picture>
+       <button aria-label="放大电视直播界面" data-preview="assets/live-desktop-1440.webp" data-mobile-preview="assets/live-mobile-800.webp" data-preview-title="电视直播界面" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></button>
+      </article>
+      <article class="scene library reveal">
+       <h3><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg>我的片库</h3>
+       <p>继续看、想看、离线与收藏</p>
+       <picture>
+        <source media="(max-width: 767px)" srcset="assets/library-mobile-480.webp"/>
+        <img src="assets/library-desktop-800.webp" alt="我的片库界面" loading="lazy"/>
+       </picture>
+       <button aria-label="放大我的片库界面" data-preview="assets/library-desktop-1440.webp" data-mobile-preview="assets/library-mobile-800.webp" data-preview-title="我的片库界面" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></button>
+      </article>
     </div>
-   </div>
-   <section aria-labelledby="explore-title" class="explore section-space" id="overview">
-    <div class="container">
-     <div class="section-heading reveal">
-      <div>
-       <p class="eyebrow">
-        THE EXPERIENCE / 产品体验
-       </p>
-       <h2 id="explore-title">
-        喜欢的世界，
-        <br/>
-        <span class="muted">
-         就在这里展开。
-        </span>
-       </h2>
-      </div>
-      <p class="section-description">
-       好片值得被发现，好内容值得被珍藏。
-       <br/>
-       在一个熟悉的入口，找到下一次心动。
-      </p>
-     </div>
-     <article class="feature feature-discover">
-      <div class="feature-index">
-       <span>
-        01 / DISCOVER
-       </span>
-       <span>
-        发现 · 影视
-       </span>
-      </div>
-      <div class="feature-layout">
-       <div class="feature-art reveal">
-        <div aria-hidden="true" class="art-orbit">
-        </div>
-        <div class="app-window feature-window">
-         <div aria-hidden="true" class="window-bar">
-          <span class="window-dots">
-           <i>
-           </i>
-           <i>
-           </i>
-           <i>
-           </i>
-          </span>
-          <span>
-           danbo
-          </span>
-          <span class="window-indicator">
-          </span>
-         </div>
-         <picture>
-          <source height="1596" media="(max-width: 767px)" sizes="(max-width: 767px) 240px, 300px" srcset="assets/home-mobile-480.webp 480w, assets/home-mobile-800.webp 800w" width="800"/>
-          <img alt="影视发现界面，精选内容与年度榜单" decoding="async" height="879" loading="lazy" sizes="(max-width: 767px) 240px, (max-width: 1100px) 60vw, 820px" src="assets/home-desktop-800.webp" srcset="assets/home-desktop-800.webp 800w, assets/home-desktop-1440.webp 1440w" width="1440"/>
-         </picture>
-        </div>
-        <div class="art-caption">
-         <span>
-          精选与榜单，总有一部适合此刻。
-         </span>
-         <button class="text-button preview-button" data-mobile-preview="assets/home-mobile-800.webp" data-preview="assets/home-desktop-1440.webp" data-preview-title="影视发现界面" hidden="" type="button">
-          查看界面
-          <svg aria-hidden="true" class="icon">
-           <use href="#i-expand">
-           </use>
-          </svg>
-         </button>
-        </div>
-       </div>
-       <div class="feature-copy reveal">
-        <p class="eyebrow">
-         给期待，一个好去处
-        </p>
-        <h3>
-         下一部心动，
-         <br/>
-         不用等太久。
-        </h3>
-        <p>
-         从热门剧集到年度榜单，把寻找的时间，留给真正喜欢的故事。
-        </p>
-        <ul class="feature-list">
-         <li>
-          <svg aria-hidden="true" class="icon">
-           <use href="#i-search">
-           </use>
-          </svg>
-          <span>
-           <strong>
-            找你想看的
-           </strong>
-           <small>
-            从搜索开始，遇见喜欢的内容
-           </small>
-          </span>
-         </li>
-         <li>
-          <svg aria-hidden="true" class="icon">
-           <use href="#i-heart">
-           </use>
-          </svg>
-          <span>
-           <strong>
-            把喜欢留下
-           </strong>
-           <small>
-            想看与继续看，收进自己的片库
-           </small>
-          </span>
-         </li>
-         <li>
-          <svg aria-hidden="true" class="icon">
-           <use href="#i-play">
-           </use>
-          </svg>
-          <span>
-           <strong>
-            换一块屏幕，继续精彩
-           </strong>
-           <small>
-            为手机、电视与桌面适配的体验
-           </small>
-          </span>
-         </li>
-        </ul>
-       </div>
-      </div>
-     </article>
-     <article class="feature feature-live">
-      <div class="feature-index">
-       <span>
-        02 / ON AIR
-       </span>
-       <span>
-        此刻 · 直播
-       </span>
-      </div>
-      <div class="feature-layout">
-       <div class="feature-copy reveal">
-        <p class="eyebrow">
-         <span class="live-dot">
-         </span>
-         正在发生的精彩
-        </p>
-        <h3>
-         此刻的世界，
-         <br/>
-         即刻在场。
-        </h3>
-        <p>
-         打开熟悉的频道，让新闻、赛事和陪伴，回到生活的现场。
-        </p>
-        <div class="live-notes">
-         <span>
-          频道分组
-         </span>
-         <span>
-          播放源切换
-         </span>
-         <span>
-          全屏观看
-         </span>
-        </div>
-        <a class="text-link" href="#download">
-         把现场带到你的屏幕
-         <svg aria-hidden="true" class="icon">
-          <use href="#i-arrow">
-          </use>
-         </svg>
-        </a>
-       </div>
-       <div class="feature-art live-art reveal">
-        <div class="app-window feature-window">
-         <div aria-hidden="true" class="window-bar">
-          <span class="window-dots">
-           <i>
-           </i>
-           <i>
-           </i>
-           <i>
-           </i>
-          </span>
-          <span>
-           danbo
-          </span>
-          <span class="window-indicator">
-          </span>
-         </div>
-         <picture>
-          <source height="1596" media="(max-width: 767px)" sizes="(max-width: 767px) 240px, 300px" srcset="assets/live-mobile-480.webp 480w, assets/live-mobile-800.webp 800w" width="800"/>
-          <img alt="电视直播界面，播放器与分组频道列表" decoding="async" height="879" loading="lazy" sizes="(max-width: 767px) 240px, (max-width: 1100px) 60vw, 820px" src="assets/live-desktop-800.webp" srcset="assets/live-desktop-800.webp 800w, assets/live-desktop-1440.webp 1440w" width="1440"/>
-         </picture>
-        </div>
-        <span aria-hidden="true" class="on-air-label">
-         <span class="live-dot">
-         </span>
-         LIVE / 每一刻，都值得在场
-        </span>
-        <div class="art-caption">
-         <span>
-          大小屏幕，同样投入。
-         </span>
-         <button class="text-button preview-button" data-mobile-preview="assets/live-mobile-800.webp" data-preview="assets/live-desktop-1440.webp" data-preview-title="电视直播界面" hidden="" type="button">
-          查看界面
-          <svg aria-hidden="true" class="icon">
-           <use href="#i-expand">
-           </use>
-          </svg>
-         </button>
-        </div>
-       </div>
-      </div>
-     </article>
-    </div>
-   </section>
-   <section aria-labelledby="library-title" class="library-section section-space">
-    <div class="container">
-     <div class="section-heading reveal">
-      <div>
-       <p class="eyebrow">
-        03 / YOUR UNIVERSE
-       </p>
-       <h2 id="library-title">
-        看之外，
-        <br/>
-        <span class="muted">
-         还有听与读。
-        </span>
-       </h2>
-      </div>
-      <p class="section-description">
-       收藏一部电影、一段旋律、一本书。
-       <br/>
-       把独处的时光，过成喜欢的模样。
-      </p>
-     </div>
-     <div class="library-layout">
-      <div class="library-showcase reveal">
-       <div class="library-showcase-top">
-        <span>
-         <svg aria-hidden="true" class="icon">
-          <use href="#i-heart">
-          </use>
-         </svg>
-         我的片库
-        </span>
-        <span>
-         THE PERSONAL COLLECTION
-        </span>
-       </div>
-       <div class="app-window library-window">
-        <div aria-hidden="true" class="window-bar">
-         <span class="window-dots">
-          <i>
-          </i>
-          <i>
-          </i>
-          <i>
-          </i>
-         </span>
-         <span>
-          danbo
-         </span>
-         <span class="window-indicator">
-         </span>
-        </div>
-        <picture>
-         <source height="1596" media="(max-width: 767px)" sizes="(max-width: 767px) 240px, 300px" srcset="assets/library-mobile-480.webp 480w, assets/library-mobile-800.webp 800w" width="800"/>
-         <img alt="个人片库界面，继续看、想看、音乐和阅读入口" decoding="async" height="1077" loading="lazy" sizes="(max-width: 767px) 240px, (max-width: 1100px) 60vw, 820px" src="assets/library-desktop-800.webp" srcset="assets/library-desktop-800.webp 800w, assets/library-desktop-1440.webp 1440w" width="1440"/>
-        </picture>
-       </div>
-       <div class="art-caption">
-        <span>
-         继续看、想看、离线，留住你的热爱。
-        </span>
-        <button class="text-button preview-button" data-mobile-preview="assets/library-mobile-800.webp" data-preview="assets/library-desktop-1440.webp" data-preview-title="个人片库界面" hidden="" type="button">
-         查看界面
-         <svg aria-hidden="true" class="icon">
-          <use href="#i-expand">
-          </use>
-         </svg>
-        </button>
-       </div>
-      </div>
-      <div class="world-cards">
-       <article class="world-card music-card reveal">
-        <div class="world-card-copy">
-         <p class="eyebrow">
-          DANBO MUSIC
-         </p>
-         <h3>
-          给日常，
-          <br/>
-          一张私人唱片。
-         </h3>
-         <p>
-          热歌榜 · 多平台搜索
-          <br/>
-          收藏与下载
-         </p>
-         <span class="world-label">
-          <svg aria-hidden="true" class="icon">
-           <use href="#i-music">
-           </use>
-          </svg>
-          音乐模式
-         </span>
-        </div>
-        <div aria-hidden="true" class="vinyl-art">
-         <div class="vinyl-disc">
-          <span>
-           <svg aria-hidden="true" class="icon">
-            <use href="#i-planet">
-            </use>
-           </svg>
-          </span>
-         </div>
-         <i class="vinyl-arm">
-         </i>
-        </div>
-       </article>
-       <article class="world-card reading-card reveal">
-        <div class="world-card-copy">
-         <p class="eyebrow">
-          DANBO READING
-         </p>
-         <h3>
-          翻一页，
-          <br/>
-          遇见新世界。
-         </h3>
-         <p>
-          文字 · 漫画 · 有声
-          <br/>
-          离线阅读
-         </p>
-         <span class="world-label">
-          <svg aria-hidden="true" class="icon">
-           <use href="#i-book">
-           </use>
-          </svg>
-          阅读世界
-         </span>
-        </div>
-        <div aria-hidden="true" class="book-art">
-         <div class="book-back">
-         </div>
-         <div class="book-front">
-          <svg aria-hidden="true" class="icon">
-           <use href="#i-book">
-           </use>
-          </svg>
-          <span>
-           DANBO
-           <br/>
-           STORIES
-          </span>
-         </div>
-        </div>
-       </article>
-      </div>
-     </div>
+    <div class="extras reveal">
+     <article><svg class="icon" aria-hidden="true"><use href="#i-music"/></svg><h3>音乐</h3><p>热歌榜 · 多平台搜索 · 收藏与下载</p></article>
+     <article><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><h3>阅读</h3><p>文字 · 漫画 · 有声 · 离线阅读</p></article>
     </div>
    </section>
    <section aria-labelledby="download-title" class="download-section section-space" id="download">
@@ -730,14 +320,10 @@
      <div class="section-heading reveal">
       <div>
        <p class="eyebrow">
-        TAKE YOUR WORLD WITH YOU / 下载
+        DOWNLOAD
        </p>
        <h2 id="download-title">
-        选一块屏幕，
-        <br/>
-        <span class="muted">
-         即刻开始。
-        </span>
+        下载应用
        </h2>
       </div>
       <p class="section-description">
@@ -1615,6 +1201,7 @@
     </div>
    </div>
   </footer>
+  <a class="dock primary" href="#download"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>立即下载</a>
   <dialog aria-labelledby="preview-title" class="screenshot-dialog">
    <div class="dialog-toolbar">
     <h2 id="preview-title">

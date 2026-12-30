@@ -308,3 +308,45 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('#hero, #overview, #download, #tutorial, #quotes').forEach(section => sectionObserver.observe(section));
   }
 });
+
+// 首屏手动切换，滚动时仅移动背景海报。
+document.addEventListener('DOMContentLoaded', () => {
+  const stage = document.querySelector('.stage');
+  const slides = [...stage.querySelectorAll('.phone img')];
+  const controls = [...stage.querySelectorAll('.pager button')];
+  let current = 0;
+  function show(index) {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      slide.hidden = i !== current;
+      controls[i].setAttribute('aria-pressed', String(i === current));
+    });
+  }
+  controls.forEach((button, i) => button.addEventListener('click', () => show(i)));
+  let start;
+  stage.addEventListener('touchstart', event => { start = event.touches[0]; }, { passive: true });
+  stage.addEventListener('touchend', event => {
+    const end = event.changedTouches[0];
+    const dx = end.clientX - start.clientX;
+    if (Math.abs(dx) > Math.max(40, Math.abs(end.clientY - start.clientY))) show(current + (dx < 0 ? 1 : -1));
+  });
+
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const header = document.querySelector('.site-header');
+  const actions = document.querySelector('.hero-actions');
+  const download = document.querySelector('#download');
+  const dock = document.querySelector('.dock');
+  const wall = stage.querySelector('.wall');
+  function update() {
+    const bounds = download.getBoundingClientRect();
+    const pastHero = actions.getBoundingClientRect().bottom < header.offsetHeight;
+    const drift = motion.matches ? 0 : Math.min(92, Math.max(0, scrollY * .14));
+    header.classList.toggle('scrolled', scrollY > 16);
+    dock.classList.toggle('visible', pastHero && (bounds.top > innerHeight || bounds.bottom < 0));
+    wall.style.setProperty('--drift', drift + 'px');
+  }
+  update();
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  motion.addEventListener('change', update);
+});
